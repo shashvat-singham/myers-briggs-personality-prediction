@@ -1,4 +1,20 @@
-#   Myers Briggs Personality Prediction
+<div align="center">
+<!-- hero -->
+
+# Sixteen · MBTI Personality Prediction
+
+**Predicts a Myers–Briggs type from how a person writes, with a methodology you can check.**
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-shashvat--mbti.vercel.app-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://shashvat-mbti.vercel.app)
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+<a href="https://shashvat-mbti.vercel.app"><img src="docs/demo/demo.gif" alt="Sixteen · MBTI Personality Prediction in action" width="880"></a>
+
+<sub>Recorded on the live site · <a href="docs/demo/demo.mp4">full-quality video (MP4)</a></sub>
+
+<!-- /hero -->
+</div>
 
 Indian Institute of Technology, Kanpur - 2023
 
@@ -221,3 +237,15 @@ than falling back to insecure defaults or silently failing every write.
     The dataset was heavily imbalanced with most people identifying as introverted (I) and Intuitive (N) rather than extroverted (E) and Sensitive (S). This caused all our models to have a hard time classifying Extroversion vs. Introversion and Sensitivity vs. Intuition. We were able to overcome this problem to some extent by using Imbalance Learn’s Random Under Sampling method. This improved the scores but not significantly. We also added extra words that didn’t seem to be very helpful in classifying a personality trait to the stop words list to make the model predict more efficiently. Our model is able to predict 2 to 4 traits out of a total of 4 traits and we consider this as success because even for human readers it is difficult to accurately predict a person’s Myers Briggs personality type.
 
     In our future efforts to improve this model, we plan to add more data specifically for the types that have low counts in our current dataset to balance the classes. We also want to implement a neural network based model in an attempt to see if that can outperform our current model in accurately predicting all 4 traits of the Myers Briggs personality type.
+
+## Tech stack
+
+Next.js · React · TypeScript · Tailwind CSS · Python · Firebase · Docker · Vercel
+
+## Deployment
+
+Deployed on Vercel from this repository: every push to the production branch ships automatically, and pushes that only touch this README or `docs/demo/` are skipped.
+
+## License
+
+See [LICENSE](LICENSE).
